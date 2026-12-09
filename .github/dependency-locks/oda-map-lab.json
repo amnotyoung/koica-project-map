@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "amnotyoung/oda-map-lab",
   "source_ref": "main",
-  "source_sha": "0bcd73e0d8d0e615d5d5323e812e1a02611888ee",
+  "source_sha": "0c4098dcc446b24ff3260f743c7e9732c472d952",
   "contract": {
     "contributor_required_fields": [
       "author",
